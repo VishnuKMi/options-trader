@@ -23,7 +23,6 @@
 		"@aptos-labs/wallet-adapter-react": "^7.1.0",
 		"@ducanh2912/next-pwa": "^10.2.9",
 		"@pythnetwork/pyth-aptos-js": "^1.4.2",
-		"@pythnetwork/pyth-common-js": "^1.4.0",
 		"@radix-ui/react-collapsible": "^1.1.0",
 		"@radix-ui/react-dialog": "^1.1.1",
 		"@radix-ui/react-dropdown-menu": "^2.1.1",
